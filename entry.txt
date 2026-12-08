@@ -1,0 +1,1 @@
+Python is the only language where I can write a program in ten lines, spend three days fixing the indentation, and still call it readable.
